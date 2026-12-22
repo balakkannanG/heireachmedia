@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Company One",
+    "svgPath": "M10 10 H90 V90 H10 Z",
+    "viewBox": "0 0 100 100",
+    "fill": "#ffffff"
+  },
+  {
+    "id": 2,
+    "name": "Company Two",
+    "svgPath": "M50 10 L90 90 H10 Z",
+    "viewBox": "0 0 100 100",
+    "fill": "#ffffff"
+  },
+  {
+    "id": 3,
+    "name": "Company Three",
+    "svgPath": "M50 15 A35 35 0 1 0 49.9 15",
+    "viewBox": "0 0 100 100",
+    "fill": "#ffffff"
+  },
+  {
+    "id": 4,
+    "name": "Company Four",
+    "svgPath": "M20 80 Q50 10 80 80 Z",
+    "viewBox": "0 0 100 100",
+    "fill": "#ffffff"
+  },
+  {
+    "id": 5,
+    "name": "Company Five",
+    "svgPath": "M10 50 H90 M50 10 V90",
+    "viewBox": "0 0 100 100",
+    "fill": "#ffffff"
+  },
+  {
+    "id": 6,
+    "name": "Company Six",
+    "svgPath": "M30 20 H70 V80 H30 Z",
+    "viewBox": "0 0 100 100",
+    "fill": "#ffffff"
+  }
+]

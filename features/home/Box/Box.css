@@ -1,0 +1,50 @@
+
+.grid-layout {
+  display: grid;
+  width: 100%;
+  max-width: 1200px;
+  height: 500px;
+  box-sizing: border-box;
+  padding: 1.5rem clamp(1rem, 4vw, 3.5rem);
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 120px minmax(0, 1fr) 120px;
+  gap: 0;
+}
+
+.grid-layout > div,
+.grid-layout svg {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.grid-layout svg {
+  display: block;
+}
+
+.half-width {
+  grid-column: span 2;
+  height: 120px;
+  /* border: 1px solid white; */
+}
+
+.quarter-width {
+  grid-column: span 1;
+  /* border: 1px solid white;     */
+}
+
+.quarter-width section {
+  width: 100%;
+  min-width: 0;
+}
+
+.one-col {
+  grid-column: span 1;
+  height: 120px;
+  /* border: 1px solid white; */
+}
+
+.two-col {
+  grid-column: span 2;
+  height: 120px;
+  /* border: 1px solid white; */
+}

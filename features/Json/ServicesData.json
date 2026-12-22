@@ -1,0 +1,261 @@
+{
+    "services": [
+      {
+        "header": "Digital Marketing",
+        "cardData": [
+            {
+              "title": "Branding",
+              "description": "A strong <strong> Brand Identity </strong> sets you apart in a competitive market.",
+              "longDescription":"A strong Brand identity sets you apart in a competitive market. We create Strategic Branding Solutions that enhance brand recognition, build customer trust, and drive business growth through compelling visual storytelling and market positioning.",
+              "image":"/images/services/Digital Marketing/new/branding.png"
+            },
+            {
+              "title": "Search Engine Optimization & Marketing",
+              "description": "Our <strong> SEO Strategies </strong> drive organic traffic, improve Google rankings, and enhance visibility.",
+              "longDescription":"Our SEO Strategies drive organic traffic, improve Google rankings, and enhance online visibility. We optimize with high-intent keywords, technical SEO, and content marketing, ensuring your brand stays ahead in search engine results and attracts qualified leads.",
+              "image":"/images/services/Digital Marketing/new/SEO.png"
+
+            },
+            {
+              "title": "Retargetting & Remarketing",
+              "description": "We implement <strong> Strategic Retargeting & Remarketing </strong> campaigns to reconnect with potential customers.",
+              "longDescription": "We implement strategic retargeting & remarketing campaigns to reconnect with potential customers who have shown interest in your brand. Through personalized ad placements, dynamic content, & cross-platform targeting, we enhance brand recall & drive higher conversion rates",
+              "image":"/images/services/Digital Marketing/new/remarketing.png"
+
+
+            },
+            {
+              "title": "Social Media Management & Marketing",
+              "description": "We craft data-driven <strong>Social Media Strategies </strong> to enhance brand awareness.",
+              "longDescription": "We craft data-driven Social Media Strategies to enhance brand awareness, boost customer engagement, and drive high-converting traffic. From content creation to performance optimization, we manage your presence across Facebook, Instagram, LinkedIn, and more for measurable success.",
+                            "image":"/images/services/Digital Marketing/new/SMM.png"
+
+            },
+            {
+              "title": "Pay-per-Click",
+              "description": "Our pay-per-click (PPC) campaigns deliver high-converting leads through <strong>Google Ads</strong>.",
+              "longDescription":"Our pay-per-click (PPC) campaigns deliver high-converting leads through Google Ads, Meta Ads, and LinkedIn Ads. With data-driven bidding strategies, A/B testing, and audience targeting, we ensure maximum ROI and Immediate brand visibility.",
+                           "image":"/images/services/Digital Marketing/new/ppc.png"
+
+            },
+            {
+              "title": "Lead Generation & Sales Funnel Optimization",
+              "description": "We design <strong> High-Converting Lead Generation Strategies </strong> & optimize sales.",
+              "longDescription":"We design high-converting lead generation strategies & optimize sales funnels to nurture prospects at every stage. Using targeted outreach, persuasive landing pages, & automation, we drive qualified leads & maximize customer acquisition.",
+              "image":"/images/services/Digital Marketing/new/Sales Funnel Optimization.png"
+            },
+            {
+              "title": "SMS & WhatsApp Marketing",
+              "description": "We create <strong> Personalized SMS & WhatsApp Marketing Campaigns </strong> to drive customer engagement & boost conversion rates.",
+              "longDescription":"We create personalized SMS & WhatsApp marketing campaigns to drive customer engagement & boost conversion rates. With automated messaging, segmentation, & interactive chat strategies, we ensure real-time communication & stronger brand connections.",
+              "image":"/images/services/Digital Marketing/new/whatsapp marketing.png"
+            },
+            {
+              "title": "Email Marketing",
+              "description": "Our <strong> Email Marketing Strategies </strong> focus on personalized content, automation, & audience segmentation.",
+              "longDescription":"Our email marketing strategies focus on personalized content, automation, & audience segmentation to maximize open rates & customer engagement. From drip campaigns to newsletter optimization, we help build lasting customer relationships & boost ROI.",
+              "image":"/images/services/Digital Marketing/new/email marketing.png"
+
+            }
+          ]
+      },
+       {
+        "header": "Web & App Development",
+        "cardData":[
+          {
+          "title":"UI/UX Design",
+          "description":"We craft intuitive <strong>UI & seamless UX designs</strong> that enhance user engagement",
+          "longDescription":"We craft intuitive UI & seamless UX designs that enhance user engagement & conversions. By focusing on user behavior, interactive prototypes, & responsive design, we ensure visually appealing, high-performance digital experiences that drive results.",
+          "image":"/images/services/Web&App Development/new/Uiux Design.png"
+        },
+          {
+          "title":"Progressive Web Apps",
+          "description":"We develop Progressive Web Apps (PWAs) that combine the best of web & mobile ..",
+          "longDescription":"We develop Progressive Web Apps (PWAs) that combine the best of web & mobile apps, offering lightning-fast performance, offline accessibility, & seamless user experience. With responsive design & push notifications, we enhance engagement & retention.",
+          "image":"/images/services/Web&App Development/new/Progressive web apps.png"
+        },
+          {
+          "title":"Chatbot Development",
+          "description":"We build AI-powered chatbots that provide instant customer support, lead generation .",
+          "longDescription":"We build AI-powered chatbots that provide instant customer support, lead generation, & personalized interactions. With NLP integration, multi-platform compatibility, & automation, our chatbots improve user experience & operational efficiency.",
+          "image":"/images/services/Web&App Development/new/Chatbot Development.png"
+        },
+          {
+          "title":"Landing Page Optimization",
+          "description":"We design high-converting landing pages with compelling visuals, persuasive copy,",
+          "longDescription":"We design high-converting landing pages with compelling visuals, persuasive copy, & seamless navigation to maximize user engagement & lead generation. Through A/B testing, speed optimization, & mobile responsiveness, we ensure peak performance & higher conversion rates..",
+          "image":"/images/services/Web&App Development/new/Landing page.png"
+        },
+          {
+          "title":"Custom Software Solutions",
+          "description":"We develop scalable & customized software solutions designed to meet unique ..",
+          "longDescription":"We develop scalable & customized software solutions designed to meet unique business needs. With cutting-edge technology, seamless integrations, & user-centric design, we create efficient, high-performance applications that drive productivity & innovation.",
+          "image":"/images/services/Web&App Development/custom-software-solutions.svg"
+        }
+      ]
+      },
+      {
+        "header": "Market Place & Marketing",
+        "cardData":[
+          {
+          "title":"Market Research & Competitor Analysis",
+          "description":"We conduct <strong>in-depth market research & competitor analysis</strong> to identify trends, customer behavior & ",
+          "longDescription":"We conduct in-depth market research & competitor analysis to identify trends, customer behavior & opportunities. With data-backed insights & performance benchmarking, we help brands stay ahead of the competition.",
+          "image":"/images/services/MarketPlace & Marketing/new/market research.png"
+        },
+          {
+          "title":"Concussion Rate Optimization",
+          "description":"We optimize customer journeys, landing pages & checkout processes to reduce   ..",
+          "longDescription":"We optimize customer journeys, landing pages & checkout processes to reduce drop-offs & boost conversions. Using A/B testing, UX improvements & analytics, we ensure higher ROI & sustained revenue growth.",
+          "image":"/images/services/MarketPlace & Marketing/new/CRO.png"
+        },
+          {
+          "title":"Growth & Business Solutions",
+          "description":"Our growth solutions focus on brand positioning, market expansion & digital transformation.",
+          "longDescription":"Our growth solutions focus on brand positioning, market expansion & digital transformation. With performance-driven tactics & automation, we help businesses achieve sustainable scalability & profitability.",
+          "image":"/images/services/MarketPlace & Marketing/new/Growth and business solution.png"
+        },
+          {
+          "title":"Business Consulting & Strategy",
+          "description":"We provide customized <strong>business consulting </strong> with <strong>strategic roadmaps</strong> ",
+          "longDescription":"We provide customized business consulting with strategic roadmaps, financial planning & process optimization. Our insights empower brands to navigate challenges, seize opportunities & drive exponential growth.",
+          "image":"/images/services/MarketPlace & Marketing/new/business strategy.png"
+        }
+      ]
+      },
+      {
+        "header":"E-Commerce & Marketing",
+        "cardData":[
+          {
+            "title":"E-Commerce Store Setup & Management",
+            "description":"We create & manage high-performance e-commerce stores on Overall ",
+            "longDescription":"We create & manage high-performance e-commerce stores on Overall Channels. Our solutions ensure smooth operations, seamless UX & optimized inventory management.",
+            "image":"/images/services/E-Commerce & Marketing/new/E-commerce store setup.png"
+          },
+          {
+            "title":"Product Listing & Optimization",
+            "description":"We optimize product listings with high-ranking keywords, compelling ..",
+            "longDescription":"We optimize product listings with high-ranking keywords, compelling descriptions & SEO strategies to boost visibility, discoverability & conversions across marketplaces & e-commerce stores.",
+            "image":"/images/services/E-Commerce & Marketing/new/Product Listing & Optimization.png"
+          },
+          {
+            "title":"Festive & Seasonal Marketing",
+            "description":"We design seasonal promotions & festive campaigns that leverage",
+            "longDescription":"We design seasonal promotions & festive campaigns that leverage consumer trends & holiday shopping behaviors, ensuring brands capture peak sales opportunities.",
+            "image":"/images/services/E-Commerce & Marketing/new/Festive & Seasonal Marketing.png"
+          },
+          {
+            "title":"E-Commerce Ad Campaigns",
+            "description":"We run data-driven ad campaigns across Google Shopping, Meta, Amazon ",
+            "longDescription":"We run data-driven ad campaigns across Google Shopping, Meta, Amazon & Flipkart Ads to enhance product visibility, attract high-intent buyers & boost revenue.",
+            "image":"/images/services/E-Commerce & Marketing/new/E-commerce ad campaign.png"
+          }
+        ]
+     },
+      {
+        "header":"Production",
+        "cardData":[
+          {
+            "title":"Video Production",
+            "description":"We produce high-impact videos, including brand films, promotional ads ",
+            "longDescription":"We produce high-impact videos, including brand films, promotional ads & explainer videos, crafted for maximum audience engagement & conversion.",
+            "image":"/images/services/Production/new/video production.png"
+          },
+          {
+            "title":"Motion Graphics & 3D Animations",
+            "description":"We create dynamic motion graphics & immersive 3D animations that enhance brand storytelling, product visualization & user engagement",
+            "longDescription":"We create dynamic motion graphics & immersive 3D animations that enhance brand storytelling, product visualization & user engagement",
+            "image":"/images/services/Production/new/motion graphic and animation.png"
+          },
+          {
+            "title":"ScriptWriting & Story Boarding",
+            "description":"We develop compelling scripts & brand storytelling that align with business goals,",
+            "longDescription":"We develop compelling scripts & brand storytelling that align with business goals, emotional triggers & audience preferences for maximum brand recall.",
+            "image":"/images/services/Production/new/script writing and storyboading.png"
+          },
+          {
+            "title":"AI Generated Content & Voice Overs",
+            "description":"We leverage AI-driven content creation & voiceovers to generate natural, engaging & high-quality multimedia content for videos, podcasts & branding.",
+            "longDescription":"We leverage AI-driven content creation & voiceovers to generate natural, engaging & high-quality multimedia content for videos, podcasts & branding.",
+            "image":"/images/services/Production/new/ai generated content.png"
+          },
+          {
+            "title":"Podcast Production",
+            "description":"We produce professional podcasts, handling everything from scripting &  ",
+            "longDescription":"We produce professional podcasts, handling everything from scripting & recording to editing & distribution, ensuring seamless listener engagement.",
+            "image":"/images/services/Production/new/podcast production.png"
+          },
+          {
+            "title":"Promotional Content & Ad Films",
+            "description":"We create branded promotional videos & ad films tailored for social media, TV, & digital campaigns, delivering powerful messaging & audience engagement.",
+            "longDescription":"We create branded promotional videos & ad films tailored for social media, TV, & digital campaigns, delivering powerful messaging & audience engagement.",
+            "image":"/images/services/Production/new/promotional content and ad films.png"
+          }
+        ]
+      },
+      {
+        "header":"Print Media & Public Relations",
+        "cardData":[
+          {
+            "title":"Press Releases & Media Outreach",
+            "description":"We create & distribute press releases across top media outlets, securing.",
+            "longDescription":"We create & distribute press releases across top media outlets, securing valuable coverage & brand credibility in digital & traditional media.",
+            "image":"/images/services/Print Media & Public Relations (PR)/new/Press Releases & Media Outreach.png"
+          },
+          {
+            "title":"Event Marketing & Workshops",
+            "description":"We plan & execute event marketing strategies, influencer workshops & corporate seminars, ensuring maximum brand exposure & audience participation.",
+            "longDescription":"We plan & execute event marketing strategies, influencer workshops & corporate seminars, ensuring maximum brand exposure & audience participation.",
+            "image":"/images/services/Print Media & Public Relations (PR)/new/Event Marketing & Workshops.png"
+          },
+          {
+            "title":"Live Streaming & Event Coverage",
+            "description":"We provide high-quality live streaming & event coverage, helping brands reach wider audiences through seamless digital broadcasts.",
+            "longDescription":"We provide high-quality live streaming & event coverage, helping brands reach wider audiences through seamless digital broadcasts.",
+            "image":"/images/services/Print Media & Public Relations (PR)/new/Live Streaming & Event Coverage.png"
+          },
+          {
+            "title":"Merchandise & Swag Design",
+            "description":"We design branded merchandise, corporate gifts & promotional swag, enhancing brand loyalty & customer engagement with unique takeaways.",
+            "longDescription":"We design branded merchandise, corporate gifts & promotional swag, enhancing brand loyalty & customer engagement with unique takeaways.",
+            "image":"/images/services/Print Media & Public Relations (PR)/new/Merchandise & Swag Design.png"
+          },
+          {
+            "title":"Print & Digital Collateral",
+            "description":"We create brochures, catalogs, business cards & digital assets, ensuring brand consistency & impactful messaging across all marketing channels.",
+            "longDescription":"We create brochures, catalogs, business cards & digital assets, ensuring brand consistency & impactful messaging across all marketing channels.",
+            "image":"/images/services/Print Media & Public Relations (PR)/new/Print & Digital Collateral.png"
+          }
+        ]
+      },
+      {
+        "header": "Creative Services",
+        "cardData": [
+          {
+            "title": "Graphic Design",
+            "description": "Visually stunning designs that communicate your brand message.",
+            "longDescription":"Our email marketing strategies focus on personalized content, automation, & audience segmentation to maximize open rates & customer engagement. From drip campaigns to newsletter optimization, we help build lasting customer relationships & boost ROI.",
+
+            "image":"/images/services/Digital Marketing/brands-marketing.svg"
+
+          },
+          {
+            "title": "Video Production",
+            "description": "High-quality video content to engage your audience.",
+            "longDescription":"Our email marketing strategies focus on personalized content, automation, & audience segmentation to maximize open rates & customer engagement. From drip campaigns to newsletter optimization, we help build lasting customer relationships & boost ROI.",
+
+            "image":"/images/services/Digital Marketing/brands-marketing.svg"
+
+          },
+          {
+            "title": "Photography",
+            "description": "Capture your brand's essence with professional photography.",
+            "longDescription":"Our email marketing strategies focus on personalized content, automation, & audience segmentation to maximize open rates & customer engagement. From drip campaigns to newsletter optimization, we help build lasting customer relationships & boost ROI.",
+            "image":"/images/services/Digital Marketing/brands-marketing.svg"
+
+          }
+        ]
+      }
+    ]
+  }
+  

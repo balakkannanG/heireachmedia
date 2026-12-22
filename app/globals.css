@@ -1,0 +1,189 @@
+@import url("https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-stroke-white {
+    -webkit-text-stroke: 1px #fff;
+  }
+}
+
+.service-marquee {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.service-marquee-row {
+  position: absolute;
+  right: 0;
+  left: 0;
+  overflow: hidden;
+  color: #1b1b1b;
+  font-weight: 800;
+  line-height: 0.9;
+  text-transform: uppercase;
+  white-space: nowrap;
+  
+}
+
+.service-marquee-row--large {
+  top: 8%;
+  font-size: clamp(5rem, 13vw, 9rem);
+}
+
+.service-marquee-row--medium {
+  top: 70%;
+  font-size: clamp(2.25rem, 6vw, 8rem);
+}
+
+.service-marquee-track,
+.service-marquee-group {
+  display: flex;
+  width: max-content;
+}
+
+.service-marquee-track {
+  will-change: transform;
+}
+
+.service-marquee-track--large {
+  animation: service-marquee-large 58s linear infinite;
+}
+
+.service-marquee-track--medium {
+  animation: service-marquee-medium 56s linear infinite;
+}
+
+.service-marquee-copy {
+  flex: none;
+  padding-right: 0.8em;
+}
+
+@keyframes service-marquee-large {
+  from {
+    transform: translate3d(0, 0, 0);
+
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+
+  }
+}
+
+@keyframes service-marquee-medium {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --bg-white-100: #d9d9d9;
+  --primary-color: #0066ff;
+  --bg-grey-100: #8a8a8a;
+  --courier-family: "Courier Prime", serif;
+}
+
+/* @media (prefers-color-scheme: dark) { */
+/*   :root { */
+/*     --background: #ffffff; */
+/*     --foreground: #171717; */
+/*   } */
+/* } */
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  /* font-family: "AmazingSlab", "serif"; */
+  font-style: normal;
+}
+
+.brand-bullet-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.brand-bullet-list li {
+  position: relative;
+  padding-left: 0.9em;
+}
+
+.brand-bullet-list li::before {
+  position: absolute;
+  top: 0.3em;
+  left: 0;
+  width: 0.45em;
+  height: 1em;
+  background: url("/images/brand-bullet.svg") center / contain no-repeat;
+  content: "";
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus {
+  -webkit-text-fill-color: #ffffff !important;
+  box-shadow: 0 0 0px 1000px var(--background) inset !important;
+  background-clip: padding-box !important;
+}
+
+@font-face {
+  font-family: "AmazingSlab";
+  src: url("/fonts/amazing_slab/Amazing-Slab-Regular-trial.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AmazingSlab";
+  src: url("/fonts/amazing_slab/Amazing-Slab-Bold-trial.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "AmazingSlab";
+  src: url("/fonts/amazing_slab/Amazing-Slab-Italic-trial.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "RockwellNova";
+  src: url("/fonts/rockwell-nova/RockwellNova.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "RockwellNova";
+  src: url("/fonts/rockwell-nova/RockwellNova-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "RockwellNova";
+  src: url("/fonts/rockwell-nova/RockwellNova-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
