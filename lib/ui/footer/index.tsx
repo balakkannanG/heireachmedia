@@ -6,7 +6,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { AnimatePresence } from "motion/react";
-import { Bot } from "lucide-react";
+import {
+  ArrowUpRight,
+  Bot,
+  FileText,
+  Mail,
+  MapPin,
+  Phone,
+  ShieldCheck,
+} from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import type { SimpleIcon } from "simple-icons";
 import {
   siClaude,
@@ -17,21 +26,44 @@ import {
 import React, { useEffect, useState } from "react";
 import { facebook, insta, linkedIn, whatsapp, youtube } from "@/lib/constant";
 
-const personalDetails = [
-  { info: "grow@heireachmedia.com", href: "mailto:grow@heireachmedia.com" },
-  // { info: "heireachmedia", href: "https://www.heireachmedia.com/" },
-  { info: "1,4th Cross,KHB Main Road,Post,RT Nagar,New Extension,Kaval Bairasandra,Bengaluru,Karnataka 560032", href: "https://maps.app.goo.gl/aqU8xfyu1tYqjL8e7", "target": "_blank", },
-  { info: "7022369696 / 7022379696", href: "tel:7022369696" },
+const personalDetails: {
+  label: string;
+  info: string;
+  href: string;
+  target?: React.HTMLAttributeAnchorTarget;
+  Icon: LucideIcon;
+}[] = [
+  {
+    label: "Email Us",
+    info: "grow@heireachmedia.com",
+    href: "mailto:grow@heireachmedia.com",
+    Icon: Mail,
+  },
+  {
+    label: "Our Office",
+    info: "1,4th Cross,KHB Main Road,Post,RT Nagar,New Extension,Kaval Bairasandra,Bengaluru,Karnataka 560032",
+    href: "https://maps.app.goo.gl/aqU8xfyu1tYqjL8e7",
+    target: "_blank",
+    Icon: MapPin,
+  },
+  {
+    label: "Call Us",
+    info: "7022369696 / 7022379696",
+    href: "tel:7022369696",
+    Icon: Phone,
+  },
 ];
 
 const ternsAndConditions = [
   {
     name: "Terms & Conditions",
     href: "/t-and-c",
+    Icon: FileText,
   },
   {
     name: "Privacy Policy",
     href: "/privacy-policy",
+    Icon: ShieldCheck,
   },
 ];
 
@@ -114,6 +146,40 @@ const Typeography = ({ children, href, className, target }: TypeProps) => {
     </Link>
   );
 };
+
+function QuickLinksSection({ className }: { className: string }) {
+  return (
+    <div className={className}>
+      <div className="mb-6 flex items-center gap-3">
+        <span className="text-xl font-bold text-[#0066bb] lg:pl-5">/</span>
+        <h2 className="whitespace-nowrap text-xl font-bold text-white">
+          Quick <span className="text-[#0066bb]">Links</span>
+        </h2>
+        {/* <span className="h-px flex-1 bg-gradient-to-r from-[#0066bb] to-transparent" /> */}
+      </div>
+      <div className="space-y-1 lg:pl-10">
+        {redirects.map((redirect) => (
+          <Typeography
+            key={redirect.name}
+            href={redirect.href}
+            className="text-start text-white hover:text-[#0066bb]"
+          >
+            <span className="flex items-center gap-2">
+              <ArrowUpRight
+                aria-hidden="true"
+                size={20}
+                strokeWidth={2.5}
+                className="shrink-0 text-[#0066bb]"
+              />
+              <span>{redirect.name}</span>
+            </span>
+          </Typeography>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 // const PlaneBox = () => {
 //   return (
 //     <div
@@ -159,27 +225,44 @@ export default function Footer() {
             className="col-span-3 flex flex-wrap gap-4 mt-20   w-full"
             transition={{ duration: 2, ease: "anticipate" }}
           >
-              {/* Redirects Section */}
-            <div className="lg:flex-1 flex-2 w-full lg:hidden block  sm:w-full md:w-auto ">
-              {redirects.map((redirect, index) => (
-                <Typeography key={index} href={redirect.href} className="hover:text-[#0066bb] lg:px-16   transition-colors text-centerduration-300 text-start">
-                  {redirect.name}
-                </Typeography>
-              ))}
-            </div>
+            <QuickLinksSection className="lg:flex-1 flex-2 w-full lg:hidden sm:w-full md:w-auto" />
+
             {/* Personal Details Section */}
-            <div className="lg:flex-1 flex-2 sm:w-full md:w-auto border-t border-[#a6a6a6] lg:border-t-0 pt-5 lg:pt-0 ">
-              {personalDetails.map((details, index) => (
-                <Typeography
-                  key={index}
-                  href={details.href}
-                  target={details.target}
-                  className="hover:text-[#0066bb] transition-colors duration-300 text-start lg:mx-10"
-                >
-                  {details.info}
-                </Typeography>
-              ))}
-              <div className="flex flex-wrap lg:gap-4 sm:gap-3 md:gap-3 gap-4 sm:flex-col md:flex-row lg:flex-row lg:justify-start justify-start lg:mx-10 ">
+            <div className="lg:flex-1 flex-2 sm:w-full md:w-auto  pt-5 lg:pt-0 ">
+              <div className="mb-6 flex items-center gap-3">
+                <span className="text-xl font-bold text-[#0066bb]">/</span>
+                <h2 className="whitespace-nowrap text-xl font-bold text-white">
+                  Contact <span className="text-[#0066bb]">Us</span>
+                </h2>
+                {/* <span className="h-px flex-1 bg-gradient-to-r from-[#00b7ff] to-transparent" /> */}
+              </div>
+              <div className="space-y-1 ">
+                {personalDetails.map((details) => {
+                  const Icon = details.Icon;
+
+                  return (
+                    <div key={details.label} className="flex items-start gap-5">
+                      <Icon
+                        aria-hidden="true"
+                        size={25}
+                        strokeWidth={2.5}
+                        className="mt-1 shrink-0 text-white hover:text-[#0066bb] transition-colors duration-300"
+                      />
+                      <div className="min-w-0">
+                        <p className="text-sm text-white/80 font-bold">{details.label}</p>
+                        <Typeography
+                          href={details.href}
+                          target={details.target}
+                          className="text-white hover:text-[#0066bb]"
+                        >
+                          {details.info}
+                        </Typeography>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+              <div className="flex flex-wrap lg:gap-4 sm:gap-3 md:gap-3 gap-4 sm:flex-col md:flex-row lg:flex-row lg:justify-start justify-start lg:mx-10 pl-12 lg:pl-0">
                 <Link href={linkedIn} target="_blank">
                   {/* <Image
                     src="/images/footer/linkedin.svg"
@@ -243,27 +326,41 @@ export default function Footer() {
             </div>
 
 
-            {/* Redirects Section */}
-            <div className="lg:flex-1 flex-2 w-full hidden lg:block sm:w-full md:w-auto border-t border-[#a6a6a6] lg:border-t-0 pt-5 lg:pt-0 ">
-              {redirects.map((redirect, index) => (
-                <Typeography key={index} href={redirect.href} className="hover:text-[#0066bb] lg:px-16   transition-colors text-centerduration-300 text-start">
-                  {redirect.name}
-                </Typeography>
-              ))}
-            </div>
+            <QuickLinksSection className="lg:flex-1 flex-2 w-full hidden lg:block sm:w-full md:w-auto  lg:border-t-0 lg:pt-0" />
 
             {/* Terms and Conditions Section */}
-            <div className="lg:flex-1 flex-2 w-full  sm:w-full md:w-auto border-t border-[#a6a6a6] lg:border-t-0 lg:px-1 pt-5 lg:pt-0">
-              {ternsAndConditions.map((tnc, index) => (
-                <Typeography key={index} href={tnc.href} className="hover:text-[#0066bb]  transition-colors text-centerduration-300 text-start ">
-                  {tnc.name}
-                </Typeography>
-              ))}
-              <div className="mt-6 ">
-                <p className="mb-3 text-start text-xs uppercase tracking-[0.14em] text-[#a6a6a6] sm:text-start text-centerduration-300 font-amazingSlab font-bold ">
-                  Ask AI about <span className="text-[#0066bb]"><img src="/Heireachmediafulllogo1.png" alt="AI Icon" className="h-auto w-[150px] inline-block" /></span>
+            <div className="lg:flex-1 flex-2 w-full  sm:w-full md:w-auto lg:px-1 pt-5 lg:pt-0">
+              <div className="mb-5 flex items-center gap-3">
+                <span className="text-xl font-bold text-[#0066bb]">/</span>
+                <h2 className="whitespace-nowrap text-xl font-bold text-white">
+                  Terms & <span className="text-[#0066bb]">Policies</span>
+                </h2>
+                {/* <span className="h-px flex-1 bg-gradient-to-r from-[#0066bb] to-transparent" /> */}
+              </div>
+              <div className="space-y-1">
+                {ternsAndConditions.map(({ name, href, Icon }) => (
+                  <div key={name} className="flex items-center gap-2">
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white hover:text-[#0066bb]">
+                      <Icon aria-hidden="true" size={23} strokeWidth={2} />
+                    </span>
+                    <Typeography
+                      href={href}
+                      className="text-start text-white hover:text-[#0066bb]"
+                    >
+                      {name}
+                    </Typeography>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-2 pt-4">
+                <p className="mb-4 flex items-center gap-2 text-base font-bold text-white sm:text-lg">
+                  <span className="text-xl text-[#0066bb]">/</span>
+                  <span>
+                    Ask AI About{" "}
+                    <span className="text-[#0066bb]">HEIREACH MEDIA</span>
+                  </span>
                 </p>
-                <div className="flex flex-wrap  justify-start gap-1 lg:gap-2">
+                <div className="flex flex-wrap justify-start gap-2">
                   {aiProviders.map((provider) => (
                     <a
                       key={provider.name}
@@ -272,7 +369,7 @@ export default function Footer() {
                       rel="noopener noreferrer"
                       aria-label={`Ask ${provider.name} about Heireach Media`}
                       title={provider.name}
-                      className="group flex h-[42px] w-[42px] items-center justify-center rounded-xl bg-[#000] text-[#c8c2d1] transition-colors hover:text-[#0066bb] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066bb] "
+                      className="group flex h-12 w-12 items-center justify-center rounded-xl bg-transparent text-white transition-colors hover:border-[#0066bb] hover:text-[#0066bb] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0066bb]"
                     >
                       {provider.icon ? (
                         <svg
