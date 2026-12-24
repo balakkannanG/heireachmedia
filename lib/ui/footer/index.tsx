@@ -179,12 +179,12 @@ export default function Footer() {
                   key={index}
                   href={details.href}
                   target={details.target}
-                  className="hover:text-[#0066bb] transition-colors duration-300 text-start mx-10"
+                  className="hover:text-[#0066bb] transition-colors duration-300 text-start lg:mx-10"
                 >
                   {details.info}
                 </Typeography>
               ))}
-              <div className="flex flex-wrap lg:gap-4 sm:gap-3 md:gap-3 gap-4  sm:flex-col md:flex-row lg:flex-row justify-start mx-10 ">
+              <div className="flex flex-wrap lg:gap-4 sm:gap-3 md:gap-3 gap-4 sm:flex-col md:flex-row lg:flex-row lg:justify-start justify-center mx-10 ">
                 <Link href={linkedIn} target="_blank">
                   {/* <Image
                     src="/images/footer/linkedin.svg"
@@ -257,7 +257,7 @@ export default function Footer() {
             </div>
 
             {/* Terms and Conditions Section */}
-            <div className="flex-1 sm:w-full md:w-auto  ">
+            <div className="flex-1 sm:w-full md:w-auto">
               {ternsAndConditions.map((tnc, index) => (
                 <Typeography key={index} href={tnc.href } className="hover:text-[#0066bb] transition-colors text-start duration-300  ">
                   {tnc.name}
@@ -267,7 +267,7 @@ export default function Footer() {
                 <p className="mb-3 text-start text-xs uppercase tracking-[0.14em] text-[#a6a6a6] sm:text-start text-centerduration-300 font-amazingSlab font-bold">
                   Ask AI about <span className="text-[#0066bb]"><img src="/Heireachmediafulllogo1.png" alt="AI Icon" className="h-auto w-[150px] inline-block" /></span>
                 </p>
-                <div className="flex flex-wrap justify-start sm:justify-start gap-2">
+                <div className="flex flex-wrap lg:justify-start justify-center gap-2">
                   {aiProviders.map((provider) => (
                     <a
                       key={provider.name}
@@ -321,7 +321,7 @@ export default function Footer() {
         <motion.div
           initial={{ opacity: 0 ,}}
           animate={isVisible ? { opacity: 1 } : { opacity: 0 } }
-          className="overflow-x-auto  flex justify-center items-start lg:items-center w-full md:w-auto"
+          className="overflow-x-auto flex justify-center items-start lg:items-center w-full md:w-auto "
           transition={{ duration: 2, ease: "anticipate" }}
         >
           <Image
