@@ -21,7 +21,7 @@ export default function ServiceCardsScrollReveal({
         <h2
           data-service-heading
           aria-label={sectionName}
-          className="absolute left-0 right-0 top-[40%] z-10 px-2 text-center text-[clamp(0.875rem,4vw,2.25rem)] leading-[1.05] font-extrabold uppercase text-primary_text lg:text-[clamp(1.25rem,5vw,3.25rem)] lg:whitespace-nowrap text-stroke-white"
+          className="absolute left-0 right-0 top-[40%] z-10 px-2 text-center text-[clamp(0.875rem,6vw,2.25rem)] leading-[1.05] font-extrabold uppercase text-primary_text lg:text-[clamp(1.25rem,5vw,3.25rem)] lg:whitespace-nowrap text-shadow-white"
         >
           {sectionName
             .trim()

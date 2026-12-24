@@ -5,8 +5,8 @@
 @tailwind utilities;
 
 @layer utilities {
-  .text-stroke-white {
-    -webkit-text-stroke: 1px #fff;
+  .text-shadow-white {
+    text-shadow: 3px 1px 2px #fff;
   }
 }
 
