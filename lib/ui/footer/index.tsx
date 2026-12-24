@@ -20,7 +20,7 @@ import { facebook, insta, linkedIn, whatsapp, youtube } from "@/lib/constant";
 const personalDetails = [
   { info: "grow@heireachmedia.com", href: "mailto:grow@heireachmedia.com" },
   // { info: "heireachmedia", href: "https://www.heireachmedia.com/" },
-  { info: " 1, 4th Cross, KHB Main Road, Post, RT Nagar, New Extension, Kaval Bairasandra, Bengaluru, Karnataka 560032", href: "https://maps.app.goo.gl/aqU8xfyu1tYqjL8e7",  "target": "_blank", },
+  { info: "1,4th Cross,KHB Main Road,Post,RT Nagar,New Extension,Kaval Bairasandra,Bengaluru,Karnataka 560032", href: "https://maps.app.goo.gl/aqU8xfyu1tYqjL8e7",  "target": "_blank", },
   { info: "7022369696 / 7022379696", href: "tel:7022369696" },
 ];
 
