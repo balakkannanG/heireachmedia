@@ -1,6 +1,12 @@
 "use client";
 
-import { useContext, useEffect, useRef, useState } from "react";
+import {
+  useContext,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import type { ReactNode } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -16,51 +22,53 @@ const pinTopOffset = 80;
 
 export default function PinnedServiceReveal({
   children,
+  sectionName,
 }: {
   children: ReactNode;
+  sectionName: string;
 }) {
   const sectionRef = useRef<HTMLDivElement>(null);
   const preloaderComplete = useContext(PreloaderCompleteContext);
-  const [sectionName, setSectionName] = useState("DIGITAL MARKETING");
+  const normalizedSectionName = sectionName.trim().toUpperCase();
+  const [marqueeSectionName, setMarqueeSectionName] = useState(
+    normalizedSectionName,
+  );
+  const [isMarqueeVisible, setIsMarqueeVisible] = useState(true);
 
   useEffect(() => {
-    const section = sectionRef.current;
-    const heading = section?.querySelector<HTMLElement>(
-      "[data-service-heading]",
-    );
-    if (!heading) return;
+    if (marqueeSectionName === normalizedSectionName) return;
 
-    const updateSectionName = () => {
-      const name = heading.getAttribute("aria-label") || heading.textContent;
-      if (name?.trim()) setSectionName(name.trim().toUpperCase());
-    };
+    setIsMarqueeVisible(false);
+    const timeout = window.setTimeout(() => {
+      setMarqueeSectionName(normalizedSectionName);
+      setIsMarqueeVisible(true);
+    }, 250);
 
-    updateSectionName();
-    const observer = new MutationObserver(updateSectionName);
-    observer.observe(heading, {
-      attributes: true,
-      attributeFilter: ["aria-label"],
-      childList: true,
-      characterData: true,
-      subtree: true,
-    });
+    return () => window.clearTimeout(timeout);
+  }, [marqueeSectionName, normalizedSectionName]);
 
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!preloaderComplete || !sectionRef.current) return;
 
     const context = gsap.context(() => {
-      const heading = sectionRef.current?.querySelector<HTMLElement>(
+      const section = sectionRef.current;
+      if (!section) return;
+
+      const heading = section.querySelector<HTMLElement>(
         "[data-service-heading]",
       );
-      const largeMarquee = sectionRef.current?.querySelector<HTMLElement>(
+      const largeMarquee = section.querySelector<HTMLElement>(
         "[data-service-marquee-large]",
+      );
+      const largeMarqueeTrack = section.querySelector<HTMLElement>(
+        ".service-marquee-track--large",
+      );
+      const mediumMarqueeTrack = section.querySelector<HTMLElement>(
+        ".service-marquee-track--medium",
       );
       const cards = gsap.utils.toArray<HTMLElement>(
         "[data-service-card]",
-        sectionRef.current,
+        section,
       );
       const headingCharacters = heading
         ? gsap.utils.toArray<HTMLElement>(
@@ -69,63 +77,117 @@ export default function PinnedServiceReveal({
           )
         : [];
 
-      if (heading) {
-        const headingTop = heading.getBoundingClientRect().top;
-        gsap.set(heading, {
-          y: () =>
-            (window.innerHeight - heading.offsetHeight) / 2 - headingTop,
-          scale: 1.2,
-          transformOrigin: "center center",
-        });
-      }
-
-      if (headingCharacters.length > 0) {
-        gsap.from(headingCharacters, {
-          y: 24,
-          autoAlpha: 0,
-          duration: 0.6,
-          stagger: 0.045,
-          ease: "power3.out",
-        });
-      }
-
       setInitialServiceCardState(cards, window.innerHeight);
 
-      const timeline = gsap.timeline({
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: `top top+=${pinTopOffset}`,
-          end: () => `+=${cards.length * window.innerHeight * 1.1}`,
-          pin: true,
-          scrub: 1,
-          anticipatePin: 1,
-          invalidateOnRefresh: true,
-        },
-      });
-
-      if (heading) {
-        timeline.to(heading, {
-          y: 0,
-          scale: 1,
-          duration: 0.8,
-          ease: "power3.out",
-        });
-      }
-
-      if (largeMarquee) {
-        timeline.to(
-          largeMarquee,
-          {
-            top: () =>
-              window.matchMedia("(min-width: 768px)").matches ? "30%" : "8%",
-            duration: 0.8,
-            ease: "power3.out",
-          },
-          0,
+      if (largeMarqueeTrack) {
+        gsap.fromTo(
+          largeMarqueeTrack,
+          { xPercent: 0 },
+          { xPercent: -50, duration: 58, ease: "none", repeat: -1 },
         );
       }
 
-      addServiceCardRevealSequence(timeline, cards);
+      if (mediumMarqueeTrack) {
+        gsap.fromTo(
+          mediumMarqueeTrack,
+          { xPercent: 0 },
+          { xPercent: -50, duration: 56, ease: "none", repeat: -1 },
+        );
+      }
+
+      const createScrollTimeline = () => {
+        const timeline = gsap.timeline({
+          scrollTrigger: {
+            trigger: section,
+            start: `top top+=${pinTopOffset}`,
+            end: () => `+=${cards.length * window.innerHeight * 1.1}`,
+            pin: true,
+            scrub: 1,
+            anticipatePin: 1,
+            invalidateOnRefresh: true,
+          },
+        });
+
+        if (heading) {
+          timeline.fromTo(
+                heading,
+                {
+                  top: "40%",
+                  yPercent: -50,
+                  scale: 1.2,
+                  transformOrigin: "center center",
+                },
+                {
+                  top: () =>
+                    window.matchMedia("(min-width: 640px)").matches
+                      ? "2.5rem"
+                      : "1.5rem",
+                  yPercent: 0,
+                  scale: 1,
+                  duration: 0.8,
+                  ease: "power3.out",
+                },
+                0,
+          );
+        }
+
+        if (largeMarquee) {
+          timeline.to(
+            largeMarquee,
+            {
+              top: () =>
+                window.matchMedia("(min-width: 768px)").matches ? "30%" : "8%",
+              duration: 0.8,
+              ease: "power3.out",
+            },
+            0,
+          );
+        }
+
+        addServiceCardRevealSequence(timeline, cards);
+      };
+
+      if (heading) {
+        gsap.set(heading, {
+          yPercent: -50,
+          scale: 1.2,
+          transformOrigin: "center center",
+        });
+
+        const introTimeline = gsap.timeline({
+          onComplete: () => context.add(createScrollTimeline),
+        });
+
+        if (headingCharacters.length > 0) {
+          const charactersInVisualOrder = [...headingCharacters].sort(
+            (first, second) => {
+              const firstBounds = first.getBoundingClientRect();
+              const secondBounds = second.getBoundingClientRect();
+              const rowDifference =
+                Math.round(firstBounds.top) - Math.round(secondBounds.top);
+
+              return rowDifference || firstBounds.left - secondBounds.left;
+            },
+          );
+
+          introTimeline.fromTo(
+            charactersInVisualOrder,
+            {
+              x: 50,
+              opacity: 0,
+            },
+            {
+              x: 0,
+              opacity: 1,
+              duration: 0.45,
+              stagger: { each: 0.04, from: "start" },
+              ease: "power2.out",
+            },
+          );
+        }
+      } else {
+        createScrollTimeline();
+      }
     }, sectionRef);
 
     return () => context.revert();
@@ -135,19 +197,28 @@ export default function PinnedServiceReveal({
     <div
       ref={sectionRef}
       data-service-reveal-section
-      className="relative h-[calc(100svh-80px)] w-full "
+      className="relative h-[calc(100svh-80px)] w-full  "
     >
-      <div className="service-marquee" aria-hidden="true">
+      <div
+        className="service-marquee"
+        aria-hidden="true"
+        style={{
+          opacity: isMarqueeVisible ? 1 : 0,
+          transition: "opacity 250ms ease-in-out",
+        }}
+      >
         <div
           data-service-marquee-large
           className="service-marquee-row service-marquee-row--large"
         >
-          <div className="service-marquee-track service-marquee-track--large">
+          <div
+            className="service-marquee-track service-marquee-track--large"
+          >
             {[0, 1].map((group) => (
               <div className="service-marquee-group" key={group}>
                 {Array.from({ length: 4 }, (_, index) => (
                   <span className="service-marquee-copy font-amazingSlab" key={index}>
-                    HEIREACH MEDIA {sectionName}
+                    HEIREACH MEDIA {marqueeSectionName}
                   </span>
                 ))}
               </div>
@@ -155,12 +226,14 @@ export default function PinnedServiceReveal({
           </div>
         </div>
         <div className="service-marquee-row service-marquee-row--medium ">
-          <div className="service-marquee-track service-marquee-track--medium">
+          <div
+            className="service-marquee-track service-marquee-track--medium"
+          >
             {[0, 1].map((group) => (
               <div className="service-marquee-group" key={group}>
                 {Array.from({ length: 4 }, (_, index) => (
                   <span className="service-marquee-copy font-amazingSlab" key={index}>
-                    HEIREACH MEDIA {sectionName}
+                    HEIREACH MEDIA {marqueeSectionName}
                   </span>
                 ))}
               </div>

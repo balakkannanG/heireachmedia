@@ -65,9 +65,9 @@ export default function OurApproach() {
     <CustomSection sectionId="our-approach-side" className="relative">
       <div className="relative w-full">
            <Header
-                        name="Our approach"
+                        name="Our Approach"
                         type="h2"
-                        className="text-center text-3xl lg:hidden block"
+                        className="text-center text-4xl lg:hidden block"
                       />
         <Box />
 

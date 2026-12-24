@@ -16,12 +16,12 @@ export default function ServiceCardsScrollReveal({
   cards: ServiceCard[];
 }) {
   return (
-    <PinnedServiceReveal>
-      <div className="relative h-full w-full font-amazingSlab ">
+    <PinnedServiceReveal sectionName={sectionName}>
+      <div className="relative h-full w-full font-amazingSlab  ">
         <h2
           data-service-heading
           aria-label={sectionName}
-          className="absolute left-0 right-0 top-6 z-10 px-2 text-center text-[clamp(0.875rem,4vw,2.25rem)] leading-[1.05]  font-extrabold uppercase text-primary_text sm:top-10 lg:text-[clamp(1.25rem,5vw,3.25rem)] lg:whitespace-nowrap text-stroke-white"
+          className="absolute left-0 right-0 top-[40%] z-10 px-2 text-center text-[clamp(0.875rem,4vw,2.25rem)] leading-[1.05] font-extrabold uppercase text-primary_text lg:text-[clamp(1.25rem,5vw,3.25rem)] lg:whitespace-nowrap text-stroke-white"
         >
           {sectionName
             .trim()

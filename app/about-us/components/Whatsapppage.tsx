@@ -116,12 +116,12 @@ export default function Whatsapppage() {
 
         {/* Description */}
         <motion.p
-          className="text-center text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-12 font-amazingSlab "
+          className="text-center  text-gray-300 text-lg max-w-4xl mx-auto mb-12 font-amazingSlab "
           initial={{ opacity: 0, y: 20 }}
           animate={isVisible ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.35, delay: 0.15, ease: "easeOut" }}
         >
-          Broadcast, Engage & Convert with an AI-powered WhatsApp Marketing Platform.<br />
+          Broadcast, Engage & Convert with an AI-powered WhatsApp Marketing Platform.
           Power your business growth with smart WhatsApp broadcasting, automated messaging, and real-time customer conversations — all from one platform.
 
         </motion.p>

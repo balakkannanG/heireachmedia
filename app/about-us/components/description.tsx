@@ -6,22 +6,22 @@ export default function Description() {
   return (
     <section
       id="about-us-description"
-      className="bg-[#0a0a0a] font-amazingSlab pb-20 px-10"
+      className="bg-[#0a0a0a] font-amazingSlab pb-20 px-10 "
     >
       {/* About HEIREACH MEDIA */}
       <motion.div
-        className="mb-12 pt-20 px-20 xs:px-0"
+        className="mb-12 pt-20 px-20 xs:px-0 "
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 2, ease: "easeOut" }}
       >
-        <h1 className="text-2xl text-white mx-auto  font-amazingSlab font-bold">
+        <h1 className="text-3xl text-white mx-auto  font-amazingSlab font-bold">
           About <span className="text-primary_text">HEIREACH MEDIA</span>
         </h1>
-        <h2 className="text-2xl font-bold mx-auto xs:text-xl font-amazingSlab text-primary_text mt-2">
+        <h2 className="text-3xl font-bold mx-auto xs:text-xl font-amazingSlab text-primary_text mt-2">
           Highlighting Brands That Matter
         </h2>
-        <p className="mt-4 mx-auto font-amazingSlab text-white xs:text-xs xs:text-justify">
+        <p className="mt-4 mx-auto font-amazingSlab text-white text-lg xs:text-xs xs:text-justify">
           At <span className="font-bold ">Heireach Media</span>, we don’t just
           create designs—we craft experiences that leave a lasting impact. Born
           from a passion for storytelling and innovation, our creative agency is
@@ -38,7 +38,7 @@ export default function Description() {
         animate={{ opacity: 1 }}
         transition={{ duration: 4, ease: "easeOut" }}
       >
-        <Header name="Our Vision & Mission" className="p-4 pb-8 text-center text-3xl" />
+        <Header name="Our Vision & Mission" className="p-4 pb-8 text-center text-4xl" />
         <div className="grid relative md:grid-cols-3 gap-8 items-center text-center md:text-left">
           {/* Vision Section */}
           <div className="space-y-4 ">
@@ -99,11 +99,11 @@ export default function Description() {
 
         {/* What We Do Best Section */}
         <div className="text-center mt-10 text-lg lg:text-lg md:text-sm">
-          <h2 className="text-3xl font-bold text-primary_text">
+          <h2 className="text-4xl font-bold text-primary_text">
             What We Do Best?
           </h2>
           <motion.ul
-            className="mt-8 grid grid-cols-1 gap-3 text-center text-gray-300 sm:grid-cols-2 md:grid-cols-3"
+            className="mt-8 grid grid-cols-1 gap-3 text-center text-gray-300 sm:grid-cols-2 md:grid-cols-3 "
             initial="hidden"
             whileInView="visible"
             viewport={{ once: false, amount: 0.3 }}
@@ -136,7 +136,7 @@ export default function Description() {
                   boxShadow: "0 0 18px rgba(0, 102, 255, 0.55)",
                   borderColor: "#0066FF",
                 }}
-                className="flex min-h-16 items-center justify-center gap-2 rounded-xl border border-gray-600 px-3 py-4 text-sm sm:text-base"
+                className="flex min-h-16 items-center justify-center gap-2 rounded-xl border border-gray-600 px-3 py-4 text-lg "
               >
                 <Image
                   src="/images/brand-bullet.svg"

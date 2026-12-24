@@ -43,8 +43,10 @@ export default function Careers() {
     canResend: false,
   });
 
+  const isSubmitEnabled = otpState.otpVerified && !otpState.isLoading;
+
   //onchange function for state update
-  const submitButtonRef = useGsapButtonAnimation();
+  const submitButtonRef = useGsapButtonAnimation(isSubmitEnabled);
 
   useEffect(() => {
     if (!otpState.otpSent) return;
@@ -227,7 +229,7 @@ export default function Careers() {
       >
         <>
           <h1 className="font-bold">
-            <span className="white text-2xl font-amazingSlab">Careers at </span>
+            <span className="white text-3xl font-amazingSlab">Careers at </span>
             <span
               className="text-primary_text font-amazingSlab"
               style={{ fontSize: "28px", fontWeight: "bold" }}
@@ -235,7 +237,7 @@ export default function Careers() {
               HEIREACH MEDIA
             </span>
           </h1>
-          <p id="c1" className="my-4 font-amazingSlab">
+          <p id="c1" className="my-4 font-amazingSlab text-lg">
             {" "}
             Ready to shape the future of branding and creativity? At Heireach
             Media, we&apos;re all about fresh ideas, bold creativity, and
@@ -251,10 +253,10 @@ export default function Careers() {
         whileInView={{ opacity: 1 }}
         transition={{ duration: 1, ease: "easeInOut" }}
       >
-        <h1 id="c2" className="text-xl font-amazingSlab font-semibold">
+        <h1 id="c2" className="text-xl font-amazingSlab font-semibold ">
           Internship opportunities
         </h1>
-        <p id="c3" className="font-amazingSlab my-4">
+        <p id="c3" className="font-amazingSlab my-4 text-lg">
           Step into the world of real-world projects, creative collaborations,
           and hands-on learning. Our internships are designed for freshers
           <br /> who want to make an impact and grow alongside a dynamic team.
@@ -270,7 +272,7 @@ export default function Careers() {
           <h1 id="c4" className="text-xl font-amazingSlab font-semibold">
             Why Us?
           </h1>
-          <ul id="c6" className="brand-bullet-list font-amazingSlab my-4">
+          <ul id="c6" className="brand-bullet-list font-amazingSlab my-4 text-lg">
             <li>Work oon innovative,high-impact projects</li>
             <br />
             <li>Collaborate with passionate creatives</li>
@@ -288,7 +290,7 @@ export default function Careers() {
           <h1 id="c5" className="text-xl font-amazingSlab font-semibold">
             What We Look For:
           </h1>
-          <ul id="c7" className="brand-bullet-list font-amazingSlab my-4">
+          <ul id="c7" className="brand-bullet-list font-amazingSlab my-4 text-lg">
             <li>Fresh minds with a love for creativity</li>
             <br />
             <li>A proactive attitude and curiosity to Learn</li>
@@ -303,10 +305,10 @@ export default function Careers() {
         whileInView={{ opacity: 1 }}
         transition={{ duration: 1, ease: "easeInOut" }}
       >
-        <h1 className="text-primary_text font-amazingSlab text-3xl mt-10 mb-2 font-bold text-center">
+        <h1 className="text-primary_text font-amazingSlab text-4xl mt-10 mb-2 font-bold text-center">
           Application
         </h1>
-        <p className="text-base font-amazingSlab text-center">
+        <p className="text-lg font-amazingSlab text-center">
           Please enter your details below to apply:
         </p>
       </motion.div>
@@ -448,8 +450,10 @@ export default function Careers() {
           <div className="animated-border-layer absolute inset-0 0 border-2 border-[#0066ff] rounded-lg pointer-events-none" />
           <button
             type="submit"
-            disabled={!otpState.otpVerified || otpState.isLoading}
-            className="main-button-link relative z-10 flex items-center justify-center px-6 py-3 rounded-lg font-amazingSlab font-bold text-lg bg-[#0066ff] text-white border border-[#0066ff] hover:bg-[#0052cc] disabled:cursor-not-allowed disabled:opacity-50"
+            disabled={!isSubmitEnabled}
+            className={`main-button-link relative z-10 flex items-center justify-center px-6 py-3 rounded-lg font-amazingSlab font-bold text-lg bg-[#0066ff] text-white border border-[#0066ff] disabled:cursor-not-allowed disabled:opacity-50 ${
+              isSubmitEnabled ? "hover:bg-[#0052cc]" : ""
+            }`}
           >
             {otpState.isLoading ? "Submitting..." : "Submit"}
           </button>

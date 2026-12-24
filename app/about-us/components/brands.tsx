@@ -251,6 +251,11 @@ const brands = [
     icon: "/images/SVG/Cosmos.svg",
   },
   {
+    title: "dad interio",
+    iconshaded: "/images/SVG/Cosmos bw.svg",
+    icon: "/images/SVG/dad interio svg.svg",
+  },
+  {
     title: "Fareen Azeez",
     iconshaded: "/images/SVG/Fareen Azeez bw.svg",
     icon: "/images/SVG/Fareen Azeez.svg",
@@ -259,6 +264,11 @@ const brands = [
     title: "Fusion mont",
     iconshaded: "/images/SVG/Fusion mont bw.svg",
     icon: "/images/SVG/Fusion mont.svg",
+  },
+  {
+    title: "GMS Logo With White Boarder",
+    iconshaded: "/images/SVG/Fusion mont bw.svg",
+    icon: "/images/SVG/GMS Logo With White Boarder.svg",
   },
   {
     title: "Jhanavi Traders",
@@ -291,6 +301,11 @@ const brands = [
     icon: "/images/SVG/One world school.svg",
   },
  
+  {
+    title: "Rama Ayur Vaidya",
+    iconshaded: "/images/SVG/Sammprada bw.svg",
+    icon: "/images/SVG/Rama Ayur Vaidya.svg",
+  },
   {
     title: "Sammprada",
     iconshaded: "/images/SVG/Sammprada bw.svg",
@@ -341,6 +356,11 @@ const brands = [
     title: "Viva vertex",
     iconshaded: "/images/SVG/Viva vertex bw.svg",
     icon: "/images/SVG/Viva vertex.svg",
+  },
+  {
+    title: "wedtech svg",
+    iconshaded: "/images/SVG/Wedtech svg bw.svg",
+    icon: "/images/SVG/Wedtech svg.svg",
   },
   
 ];

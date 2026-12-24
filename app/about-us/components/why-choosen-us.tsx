@@ -68,7 +68,7 @@ export default function WhyChooseUs() {
   return (
     <section
       id="about-us-section"
-      className="relative bg-[#0a0a0a] text-white py-8 px-4 md:px-0 overflow-hidden "
+      className="relative bg-[#0a0a0a] text-white py-8 px-4 md:px-0 overflow-hidden  "
     >
       <motion.div
         className="absolute top-[102px] -left-4 w-[400px] h-[400px]  "
@@ -116,7 +116,7 @@ export default function WhyChooseUs() {
 
       <div className="container mx-auto relative z-10">
         <h2
-          className={` md:mx-[3rem] lg:mx-[auto] text-4xl md:text-6xl lg:text-3xl
+          className={` md:mx-[3rem] lg:mx-[auto] text-4xl md:text-6xl lg:text-4xl
             max-w-[913px] font-amazingSlab lg:text-center xs:text-center font-bold 
             text-primary_text transition-opacity duration-300 ease-out ${
               isVisible

@@ -215,11 +215,11 @@ export default function FrequentlyAskedQuestions() {
       <div className="mx-auto max-w-6xl">
         <div className="text-center mb-12">
         
-          <h2 className="text-2xl sm:text-4xl font-amazingSlab font-bold text-[#0066ee]">
+          <h2 className="text-4xl sm:text-4xl font-amazingSlab font-bold text-[#0066ee]">
             FAQs
           </h2>
-          <p className="mt-4 text-gray-100 max-w-3xl mx-auto font-amazingSlab">
-            Find answers to the most common questions about our services,<br></br>
+          <p className="mt-4 text-gray-100 max-w-3xl mx-auto font-amazingSlab text-lg">
+            Find answers to the most common questions about our services,<br/>
             process, and how we help brands grow.
           </p>
         </div>
@@ -233,7 +233,7 @@ export default function FrequentlyAskedQuestions() {
                 ref={(el) => {
                   rowRefs.current[index] = el;
                 }}
-                className="relative flex flex-col md:flex-row md:place-items-stretch overflow-hidden h-auto md:h-32 justify-start md:gap-0"
+                className="relative flex flex-col md:flex-row md:place-items-stretch overflow-hidden h-auto md:h-24 justify-start md:gap-0"
               >
                 {/* QUESTION PILL */}
                 <button
@@ -244,10 +244,13 @@ export default function FrequentlyAskedQuestions() {
                   onClick={() => toggleIndex(index)}
                   aria-expanded={isActive}
                   aria-controls={`faq-panel-${index}`}
-                  className="shrink-0 rounded-[24px] text-white text-left text-xs  px-4 lg:px-5 lg:py-0 md:px-7 md:py-6 py-4 font-semibold focus:outline-none focus-visible:ring-20 focus-visible:ring-white/40 overflow-hidden border-2 z-10"
+                  className="shrink-0 rounded-[24px] text-white text-left text-xs  px-4 lg:px-5 lg:py-0 md:px-7 md:py-6 py-4 font-semibold focus:outline-none focus-visible:ring-20 focus-visible:ring-white/60 overflow-hidden border-[1px] z-10 leading-none "
+
+
+
                   style={{ willChange: "width, background-color" }}
                 >
-                  <span className="block  overflow-hidden  text-ellipsis lg:text-2xl md:text-[15px] font-rockwellNova ">
+                  <span className="block overflow-hidden  text-ellipsis lg:text-[18px] md:text-[15px] font-rockwellNova line-clamp-0 ">
                     {index + 1}. {faq.question}
                   </span>
                 </button>
@@ -266,7 +269,7 @@ export default function FrequentlyAskedQuestions() {
                     ref={(el) => {
                       contentRefs.current[index] = el;
                     }}
-                    className="text-xs lg:text-[16px] md:text-[14px] sm:text-[12px] leading-relaxed font-medium font-amazingSlab"
+                    className="text-xs lg:text-[14px] md:text-[12px] sm:text-[10px] leading-relaxed font-medium text-wrap font-amazingSlab"
                   >
                     {faq.answer}
                   </p>

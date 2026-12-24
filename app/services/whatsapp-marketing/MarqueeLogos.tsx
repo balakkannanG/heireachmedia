@@ -137,9 +137,9 @@ export default function MarqueeLogos() {
   const items = [...brands, ...brands]; // duplicate for seamless scroll
 
   return (
-    <div className="py-8 ">
+    <div className="py-8  ">
        <Header name="Loved by Brands. Trusted by Leaders across the globe.
-" type="h2" className="text-center text-5xl mb-8  font-amazingSlab font-bold" />
+" type="h2" className="text-center lg:text-5xl mb-8 text-4xl  font-amazingSlab font-bold" />
       <div className="max-w-full  overflow-hidden mx-auto">
         <div className="relative h-full">
           <div className="flex items-center h-full" style={{ overflow: "hidden" }}>

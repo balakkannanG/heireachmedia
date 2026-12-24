@@ -19,7 +19,8 @@ import { facebook, insta, linkedIn, whatsapp, youtube } from "@/lib/constant";
 
 const personalDetails = [
   { info: "grow@heireachmedia.com", href: "mailto:grow@heireachmedia.com" },
-  { info: "heireachmedia", href: "https://www.heireachmedia.com/" },
+  // { info: "heireachmedia", href: "https://www.heireachmedia.com/" },
+  { info: " 1, 4th Cross, KHB Main Road, Post, RT Nagar, New Extension, Kaval Bairasandra, Bengaluru, Karnataka 560032", href: "https://maps.app.goo.gl/aqU8xfyu1tYqjL8e7",  "target": "_blank", },
   { info: "7022369696 / 7022379696", href: "tel:7022369696" },
 ];
 
@@ -98,11 +99,17 @@ interface TypeProps {
   children: React.ReactNode;
   href: string;
   className?: string;
+  target?: React.HTMLAttributeAnchorTarget;
 }
 
-const Typeography = ({ children, href, className }: TypeProps) => {
+const Typeography = ({ children, href, className, target }: TypeProps) => {
   return (
-    <Link href={href} className={classnames(style.font_family, "block", className || "")}>
+    <Link
+      href={href}
+      target={target}
+      rel={target === "_blank" ? "noopener noreferrer" : undefined}
+      className={classnames(style.font_family, "block", className || "")}
+    >
       {children}
     </Link>
   );
@@ -140,9 +147,9 @@ export default function Footer() {
   return (
     <div
       id="footer-section"
-      className={"bg-black px-4 md:px-8 w-[100%]  mt-10 md:mt-20"}
+      className={"bg-black px-4 md:px-8 w-[100%]  mt-10 md:mt-20 "}
     >
-      <div className="grid grid-cols-4  gap-4 auto-rows-auto relative place-content-center ">
+      <div className="grid grid-cols-4  gap-4 auto-rows-auto relative place-content-center  lg:px-16 md:px-8 sm:px-4 px-2">
         {/* <div>
           <motion.div
             className="absolute top-0 left-0 w-[150px] h-[200px]"
@@ -162,17 +169,22 @@ export default function Footer() {
           <motion.div
             initial={{ opacity: 0 }}
             animate={isVisible ? { opacity: 1 } : { opacity: 0 }}
-            className="col-span-3 flex flex-wrap gap-4 mt-20   xl:pl-[250px] lg:pl-[150px]                                                                                                                                              0px]"
+            className="col-span-3 flex flex-wrap gap-4 mt-20  "
             transition={{ duration: 2, ease: "anticipate" }}
           >
             {/* Personal Details Section */}
-            <div className="flex-1 sm:w-full md:w-auto">
+            <div className="flex-1 sm:w-full md:w-auto  ">
               {personalDetails.map((details, index) => (
-                <Typeography key={index} href={details.href} className="hover:text-[#0066bb] transition-colors duration-300">
+                <Typeography
+                  key={index}
+                  href={details.href}
+                  target={details.target}
+                  className="hover:text-[#0066bb] transition-colors duration-300 text-start mx-10"
+                >
                   {details.info}
                 </Typeography>
               ))}
-              <div className="flex flex-wrap gap-8 sm:gap-3 md:gap-3  sm:flex-col md:flex-row lg:flex-row">
+              <div className="flex flex-wrap lg:gap-4 sm:gap-3 md:gap-3 gap-4  sm:flex-col md:flex-row lg:flex-row justify-start mx-10 ">
                 <Link href={linkedIn} target="_blank">
                   {/* <Image
                     src="/images/footer/linkedin.svg"
@@ -236,26 +248,26 @@ export default function Footer() {
             </div>
 
             {/* Redirects Section */}
-            <div className="flex-1  sm:w-full md:w-auto ">
+            <div className="flex-1   sm:w-full md:w-auto ">
               {redirects.map((redirect, index) => (
-                <Typeography key={index} href={redirect.href} className="hover:text-[#0066bb] transition-colors text-centerduration-300 text-center">
+                <Typeography key={index} href={redirect.href} className="hover:text-[#0066bb] lg:px-28   transition-colors text-centerduration-300 text-start">
                   {redirect.name} 
                 </Typeography>
               ))}
             </div>
 
             {/* Terms and Conditions Section */}
-            <div className="flex-1 sm:w-full md:w-auto ">
+            <div className="flex-1 sm:w-full md:w-auto  ">
               {ternsAndConditions.map((tnc, index) => (
-                <Typeography key={index} href={tnc.href } className="hover:text-[#0066bb] transition-colors text-center duration-300  ">
+                <Typeography key={index} href={tnc.href } className="hover:text-[#0066bb] transition-colors text-start duration-300  ">
                   {tnc.name}
                 </Typeography>
               ))}
-              <div className="mt-6">
-                <p className="mb-3 text-center text-xs uppercase tracking-[0.14em] text-[#a6a6a6] sm:text-center text-centerduration-300 font-amazingSlab font-bold">
-                  Ask AI about Heireach Media
+              <div className="mt-6 ">
+                <p className="mb-3 text-start text-xs uppercase tracking-[0.14em] text-[#a6a6a6] sm:text-start text-centerduration-300 font-amazingSlab font-bold">
+                  Ask AI about <span className="text-[#0066bb]"><img src="/Heireachmediafulllogo1.png" alt="AI Icon" className="h-auto w-[200px] inline-block" /></span>
                 </p>
-                <div className="flex flex-wrap justify-center sm:justify-center">
+                <div className="flex flex-wrap justify-start sm:justify-start gap-2">
                   {aiProviders.map((provider) => (
                     <a
                       key={provider.name}
@@ -309,7 +321,7 @@ export default function Footer() {
         <motion.div
           initial={{ opacity: 0 ,}}
           animate={isVisible ? { opacity: 1 } : { opacity: 0 } }
-          className="pr-0 md:pr-4 xl:pr-8 overflow-x-auto"
+          className="overflow-x-auto  flex justify-center items-start lg:items-center w-full md:w-auto"
           transition={{ duration: 2, ease: "anticipate" }}
         >
           <Image
@@ -321,7 +333,7 @@ export default function Footer() {
           {/* <PlaneBox /> */}
         </motion.div>
       </div>
-      <div className="flex relative justify-center items-center">
+      <div className="flex relative justify-center items-center w-full md:w-auto">
         <AnimatePresence mode="popLayout">
           <motion.div
             initial={{ opacity: 0, clipPath: "inset(0% 0 100% 0)" }}
@@ -334,7 +346,7 @@ export default function Footer() {
             className="flex-shrink justify-self-center my-20 
             flex flex-col gap-8 justify-center items-center"
           >
-            <div className="flex flex-col justify-center items-center">
+            <div className="flex flex-col justify-center items-center ">
               <Image
                 src="/images/footer/footerText1.svg"
                 alt="company name"
@@ -347,7 +359,7 @@ export default function Footer() {
                 alt="company name"
                 width={250}
                 height={45}
-                className="w-32 md:w-60 -translate-y-2"
+                className="w-32 md:w-60 -translate-y-2  "
               />
             </div>
             {/* <Image
@@ -357,7 +369,7 @@ export default function Footer() {
               height={20}
               className="justify-self-center pb-5"
             /> */}
-            <p className="font-amazingSlab">© heireachmedia@<span className="font-rockwellNova">2025</span></p>
+            <p className="font-amazingSlab w-full text-center"><span className="font-rockwellNova">© 2026</span> <span className="text-primary_text font-bold">Heireach Media</span>. All Rights Reserved. Crafted with Creativity & Passion.</p>
           </motion.div>
         </AnimatePresence>
         {/* <div className="flex-grow w-16">

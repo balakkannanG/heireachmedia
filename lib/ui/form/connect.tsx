@@ -46,10 +46,10 @@ const FormContent = ({ formState, onChange, onSuccess }: FormProps) => {
             <h2 className="text-primary_text font-bold font-amazingSlab lg:text-[46px] text-3xl text-center">
               Hei, Reach out us!
             </h2>
-            <p className={`${classNames.paragraph} mt-3 lg:text-[20px]`}>
+            <p className={`${classNames.paragraph} mt-3 lg:text-[18px]`}>
               Ready to elevate your Brand to new heights{" "}
             </p>
-            <p className={`${classNames.paragraph} mt-3 lg:text-[20px]`}>Let&apos;s make it happen.</p>
+            <p className={`${classNames.paragraph} mt-3 lg:text-[18px]`}>Let&apos;s make it happen.</p>
           </>
 
           {/** connect form */}

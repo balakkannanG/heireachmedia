@@ -79,9 +79,9 @@ export default function WhatsAppMarketingPage() {
 
   return (
     <div className="w-[100%] overflow-x-clip">
-      <main className="bg-[#0a0a0a] min-h-screen">
+      <main className="bg-[#0a0a0a] min-h-screen ">
       {/* Hero Section */}
-      <CustomSection sectionId="whatsapp-marketing-hero" className="isolate">
+      <CustomSection sectionId="whatsapp-marketing-hero" className="isolate ">
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-[#0066ee]/10 via-transparent to-[#0066ee]/10 opacity-50"></div>
 
@@ -105,9 +105,9 @@ export default function WhatsAppMarketingPage() {
               </span>
             </h1>
 
-            <p className="text-xl text-gray-400 max-w-4xl mx-auto mb-12 font-amazingSlab ">
-             Boost customer engagement with AI-powered WhatsApp marketing, bulk messaging, and automated conversations designed to increase reach, responses, & conversions.<br/>
-Connect with your audience through personalized broadcasts, smart automation, real-time support, and seamless customer communication — all from one powerful platform<br></br> powered by Official WhatsApp APIs.
+            <p className="text-lg text-gray-400 max-w-5xl mx-auto mb-12 font-amazingSlab ">
+             Boost customer engagement with AI-powered WhatsApp marketing, bulk messaging, and automated conversations designed to increase reach, responses, & conversions.
+Connect with your audience through personalized broadcasts, smart automation, real-time support, and seamless customer communication — all from one powerful platform powered by Official WhatsApp APIs.
 
             </p>
 
@@ -137,15 +137,15 @@ Connect with your audience through personalized broadcasts, smart automation, re
         <MarqueeLogos />
 
       {/* Benefits Section */}
-      <CustomSection sectionId="whatsapp-marketing-benefits" className="isolate">
+      <CustomSection sectionId="whatsapp-marketing-benefits" className="isolate ">
       <section className="py-20 border-t border-gray-800 ">
 
           <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} transition={{ duration: 0.8 }}>
             <Header name="Why WhatsApp Broadcasting?" type="h2" className="text-center text-4xl mb-8" />
             <Header name="WhatsApp Broadcasting is the Smartest Way to Reach, Engage & Convert Customers Instantly!
-" type="h2" className="text-center text-white text-2xl mb-5" />
+" type="h2" className="text-center text-white text-xl mb-5" />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8  px-28">
               {benefits.map((benefit, index) => (
                 <motion.div
                   key={index}
@@ -158,7 +158,7 @@ Connect with your audience through personalized broadcasts, smart automation, re
                     <AnimatedCounter value={benefit.start} duration={2000} />
                   </p>
                   <h3 className="text-xl font-amazingSlab font-bold text-white mb-2">{benefit.title}</h3>
-                  <p className="text-gray-400">{benefit.description}</p>
+                  <p className="text-gray-400 ">{benefit.description}</p>
                 </motion.div>
               ))}
             </div>
@@ -166,10 +166,10 @@ Connect with your audience through personalized broadcasts, smart automation, re
       
       </section>
       </CustomSection>
-
+{/* 
       <CustomSection sectionId="whatsapp-marketing-pricing" className="isolate ">
         <PricingPlans />
-      </CustomSection>
+      </CustomSection> */}
 
       {/* Why Work With Us Section */}
       <CustomSection sectionId="whatsapp-marketing-why-us" className="isolate">
@@ -178,11 +178,11 @@ Connect with your audience through personalized broadcasts, smart automation, re
           <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} transition={{ duration: 0.8 }}>
             <Header name="Why Work With Heireach Media?" type="h2" className="text-center text-4xl mb-6" />
 
-            <p className="text-center text-gray-300 max-w-3xl mx-auto mb-16 text-lg font-amazingSlab">
+            <p className="text-center text-gray-300 max-w-4xl mx-auto mb-16 text-lg font-amazingSlab">
              Turn customer conversations into real business growth with powerful WhatsApp broadcasting that helps you reach the right audience instantly, engage them with personalized communication, and convert interest into loyal customers — all through fast, meaningful, and high-response conversations.
             </p>
 
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center  px-2">
               {/* Left Features */}
               <div className="space-y-8">
                 <motion.div
@@ -399,7 +399,7 @@ Connect with your audience through personalized broadcasts, smart automation, re
           <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} transition={{ duration: 0.8 }}>
             <Header name="Powerful Features" type="h2" className="text-center text-4xl mb-16" />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8  px-28">
               {features.map((feature, index) => (
                 <motion.div
                   key={feature.id}
@@ -471,11 +471,11 @@ Connect with your audience through personalized broadcasts, smart automation, re
             <div className="absolute inset-0 opacity-5 blur-3xl"></div>
 
             <div className="relative z-10">
-              <h2 className="font-amazingSlab text-4xl font-bold text-white mb-6">
+              <h2 className="font-amazingSlab text-4xl font-bold text-primary_text mb-6 ">
                 Turn Customer Conversations Into Real Business Growth.
 
               </h2>
-              <p className="text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-amazingSlab">
+              <p className="text-lg text-gray-300 max-w-4xl mx-auto mb-10 font-amazingSlab">
                 Deliver personalized WhatsApp broadcasts, automate customer engagement, and create meaningful conversations that increase response rates and drive higher conversions.
 
               </p>

@@ -14,6 +14,14 @@ const clientProjects = [
     websiteUrl: "https://anythink.media/",
   },
   {
+    name: "Press Bangalore",
+    logo: "/images/SVG/Press_Bangalor_logo.svg",
+    description:
+      "A visually appealing website that effectively communicates the brand’s message and values. Explore the website preview.",
+    video: "/clientwork/pressbangalore.mp4",
+    websiteUrl: "https://pressbangalore.com/",
+  },
+  {
     name: "Sammprada",
     logo: "/images/SVG/Sammprada.svg",
     description:
@@ -37,6 +45,14 @@ const clientProjects = [
     video: "/clientwork/thezenauraspa.mp4",
     websiteUrl: "https://thezenauraspa.in/",
   },
+  {
+    name: "Wedtec Events",
+    logo: "/images/SVG/wedtech svg.svg",
+    description:
+      "A polished web experience created to make the brand easy to discover. Explore the website preview.",
+    video: "/clientwork/wedtech.mp4",
+    websiteUrl: "https://wedtecevents.in/",
+  },
 ];
 
 export default function OurClientWork() {
@@ -54,6 +70,8 @@ export default function OurClientWork() {
   const projectColumns = [
     [0, 2],
     [1, 3],
+    [4],
+    [5]
   ];
 
   useEffect(() => {
@@ -155,6 +173,8 @@ function ClientProjectCard({
     "order-2",
     "order-3",
     "order-4",
+    "order-5",
+    "order-6",
   ][index];
 
   return (

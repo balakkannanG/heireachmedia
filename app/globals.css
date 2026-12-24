@@ -55,39 +55,9 @@
   will-change: transform;
 }
 
-.service-marquee-track--large {
-  animation: service-marquee-large 58s linear infinite;
-}
-
-.service-marquee-track--medium {
-  animation: service-marquee-medium 56s linear infinite;
-}
-
 .service-marquee-copy {
   flex: none;
   padding-right: 0.8em;
-}
-
-@keyframes service-marquee-large {
-  from {
-    transform: translate3d(0, 0, 0);
-
-  }
-
-  to {
-    transform: translate3d(-50%, 0, 0);
-
-  }
-}
-
-@keyframes service-marquee-medium {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-
-  to {
-    transform: translate3d(-50%, 0, 0);
-  }
 }
 
 :root {

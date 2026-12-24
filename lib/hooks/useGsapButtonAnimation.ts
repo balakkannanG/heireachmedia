@@ -1,19 +1,20 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 
-export const useGsapButtonAnimation = () => {
+export const useGsapButtonAnimation = (enabled = true) => {
   const buttonRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!buttonRef.current) return;
 
     const button = buttonRef.current;
-    const borderLayer = button.querySelector(
-      ".animated-border-layer"
-    ) as HTMLElement;
-    const mainLink = button.querySelector(".main-button-link") as HTMLElement;
+    const borderLayer = button.querySelector<HTMLElement>(
+      ".animated-border-layer",
+    );
+    const mainLink = button.querySelector<HTMLElement>(".main-button-link");
+    if (!borderLayer || !mainLink) return;
 
-    // Initial state
+    gsap.killTweensOf([mainLink, borderLayer]);
     gsap.set(mainLink, {
       x: 0,
       y: 0,
@@ -25,6 +26,8 @@ export const useGsapButtonAnimation = () => {
       y: 0,
       opacity: 0,
     });
+
+    if (!enabled) return;
 
     // Hover animations
     const handleMouseEnter = () => {
@@ -69,8 +72,9 @@ export const useGsapButtonAnimation = () => {
     return () => {
       button.removeEventListener("mouseenter", handleMouseEnter);
       button.removeEventListener("mouseleave", handleMouseLeave);
+      gsap.killTweensOf([mainLink, borderLayer]);
     };
-  }, []);
+  }, [enabled]);
 
   return buttonRef;
 };

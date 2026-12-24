@@ -11,6 +11,9 @@ interface ServiceJsonCard {
   image: string;
 }
 
+const apply3DFont = (content: string) =>
+  content.replace(/\b3D\b/g, '<span class="font-rockwellNova">3D</span>');
+
 function ServiceCard({
   card,
   index,
@@ -261,7 +264,15 @@ function ServiceCard({
           }`}
         >
           <h3 className="mb-1 text-base font-bold uppercase leading-tight font-amazingSlab text-white sm:text-xl md:text-2xl">
-            {card.title}
+            {card.title.split(/(3D)/g).map((part, partIndex) =>
+              part === "3D" ? (
+                <span key={partIndex} className="font-rockwellNova">
+                  {part}
+                </span>
+              ) : (
+                part
+              ),
+            )}
           </h3>
           <div
             ref={descriptionViewportRef}
@@ -275,14 +286,14 @@ function ServiceCard({
               className={`absolute left-0 top-0 w-full text-xs leading-4 text-white/85 sm:text-sm sm:leading-6 font-amazingSlab md:text-sm md:leading-5 ${
                 stacked ? "line-clamp-3 md:line-clamp-none" : "line-clamp-3"
               }`}
-              dangerouslySetInnerHTML={{ __html: card.description }}
+              dangerouslySetInnerHTML={{ __html: apply3DFont(card.description) }}
             />
             <p
               ref={longDescriptionRef}
               data-service-long
               aria-hidden={!isExpanded}
               className="absolute left-0 top-0 w-full text-xs leading-4 text-white/85 sm:text-sm sm:leading-6 font-amazingSlab md:text-sm md:leading-5"
-              dangerouslySetInnerHTML={{ __html: card.longDescription }}
+              dangerouslySetInnerHTML={{ __html: apply3DFont(card.longDescription) }}
             />
           </div>
         </div>

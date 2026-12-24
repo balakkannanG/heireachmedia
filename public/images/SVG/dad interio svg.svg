@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 578.03 237.86">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 48.18px;
+      }
+
+      .cls-2 {
+        filter: url(#drop-shadow-1);
+      }
+
+      .cls-3, .cls-4, .cls-5 {
+        fill: #152334;
+      }
+
+      .cls-6 {
+        font-size: 109.62px;
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-4 {
+        font-size: 55.13px;
+      }
+
+      .cls-4, .cls-5 {
+        font-family: TheSeasons-Bold, 'The Seasons';
+        font-weight: 700;
+      }
+
+      .cls-5 {
+        stroke: #152334;
+        stroke-miterlimit: 10;
+        stroke-width: 2px;
+      }
+    </style>
+    <filter id="drop-shadow-1" x="-6.22" y="-6.17" width="596.4" height="256.08" filterUnits="userSpaceOnUse">
+      <feOffset dx="3" dy="3"/>
+      <feGaussianBlur result="blur" stdDeviation="3"/>
+      <feFlood flood-color="#010101" flood-opacity=".4"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient" x1="79.96" y1="184.9" x2="212.24" y2="52.62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c9a050"/>
+      <stop offset=".5" stop-color="#f3e2b3"/>
+      <stop offset="1" stop-color="#8f6b29"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-2">
+    <g>
+      <path class="cls-3" d="M50.75,177.6c8.62,13.05,19.66,23.34,32.25,31.9,32.42,22.04,64.51,17.89,101.35,6.96-16.25,14.15-36.91,20.67-58.19,21.34-32.98,1.03-64.89-10.52-89.27-32.67C15.38,185.58,2.67,159.16.44,130.07-2.52,91.55,9.46,56.8,38.73,31.13,65.7,7.48,101.75-3.57,137.44,1.02c16.21,2.09,31.46,7.72,44.07,18.6-13.71-2.8-25.98-5.9-39.27-6.86-5.35-.62-10.38-.72-15.65,0-23.19,2.15-42,12.57-59.07,27.97-10.09,9.12-18.09,20.04-23.95,32.31C27.38,106.93,29.85,145.92,50.75,177.6Z"/>
+      <path class="cls-7" d="M113.67,203.23c18.42,2.33,40.45-.73,56.12-10.47,25.09-15.61,37.48-35.63,41.86-65.05.9-6.06.73-12.66.07-18.76-2.26-20.78-12.58-40.56-28.39-54.02-21.69-18.48-43.88-25.53-72.18-18.91l-19.12,4.47c18.4-13.97,40.88-18.44,63.26-16.22,16.25,1.62,30.55,7.78,43.79,17.19,27.51,19.57,43.05,50.98,39.62,84.94-2.86,28.26-17.21,53.83-40.17,70.57-19.57,14.28-43.91,19.73-67.82,16.34-9.18-1.3-17.47-3.63-25.42-8.23l-12.24-7.09C99.23,198.21,105.91,202.25,113.67,203.23Z"/>
+      <text class="cls-4" transform="translate(48.3 139.93)"><tspan x="0" y="0">DADS</tspan></text>
+    </g>
+    <text class="cls-5" transform="translate(277.57 137.06)"><tspan class="cls-6"><tspan x="0" y="0">DADS</tspan></tspan><tspan class="cls-1"><tspan x="0" y="49.15">INTERIO</tspan></tspan></text>
+  </g>
+</svg>

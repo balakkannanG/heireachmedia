@@ -299,9 +299,9 @@ const Box = () => {
           <div className="boxani flex w-full justify-center items-center relative">
             <div className="relative w-full overflow-hidden">
               <Header
-                name="Our approach"
+                name="Our Approach"
                 type="h2"
-                className="text-center text-3xl"
+                className="text-center text-4xl"
               />
 
               <div className="flex w-full justify-center items-center relative">
@@ -372,7 +372,7 @@ const Box = () => {
                       <h4 className="text-white text-center text-[1.5rem] font-bold animationgsap">
                         Strategy
                       </h4>
-                      <p className="text-white text-center text-[0.8rem] animationgsap opacity-0">
+                      <p className="text-white text-center text-[0.8rem] animationgsap opacity-0 mb-2">
                         We craft bespoke strategies that position your brand as
                         a market leader.
                       </p>
@@ -406,7 +406,7 @@ const Box = () => {
                       <h4 className="text-white text-center text-[1.5rem] font-bold animationgsap">
                         Optimization
                       </h4>
-                      <p className="text-white text-center text-[0.8rem] animationgsap opacity-0">
+                      <p className="text-white text-center text-[0.8rem] animationgsap opacity-0 mb-2">
                         We analyze, refine & elevate performance to ensure
                         long-term success.
                       </p>
