@@ -145,7 +145,7 @@ Connect with your audience through personalized broadcasts, smart automation, re
             <Header name="WhatsApp Broadcasting is the Smartest Way to Reach, Engage & Convert Customers Instantly!
 " type="h2" className="text-center text-white text-xl mb-5" />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8  px-28">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8  lg:px-28 px-10">
               {benefits.map((benefit, index) => (
                 <motion.div
                   key={index}
@@ -399,7 +399,7 @@ Connect with your audience through personalized broadcasts, smart automation, re
           <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} transition={{ duration: 0.8 }}>
             <Header name="Powerful Features" type="h2" className="text-center text-4xl mb-16" />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8  px-28">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8  lg:px-28 px-10">
               {features.map((feature, index) => (
                 <motion.div
                   key={feature.id}

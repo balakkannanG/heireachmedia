@@ -88,7 +88,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         />
       </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased w-full min-h-screen container mx-auto `}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased w-full min-h-screen `}
       >
         <noscript>
           <iframe
