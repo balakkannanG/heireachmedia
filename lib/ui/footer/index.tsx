@@ -250,7 +250,7 @@ export default function Footer() {
             {/* Redirects Section */}
             <div className="flex-1   sm:w-full md:w-auto ">
               {redirects.map((redirect, index) => (
-                <Typeography key={index} href={redirect.href} className="hover:text-[#0066bb] lg:px-28   transition-colors text-centerduration-300 text-start">
+                <Typeography key={index} href={redirect.href} className="hover:text-[#0066bb] lg:px-16   transition-colors text-centerduration-300 text-start">
                   {redirect.name} 
                 </Typeography>
               ))}
