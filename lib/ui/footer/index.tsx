@@ -265,7 +265,7 @@ export default function Footer() {
               ))}
               <div className="mt-6 ">
                 <p className="mb-3 text-start text-xs uppercase tracking-[0.14em] text-[#a6a6a6] sm:text-start text-centerduration-300 font-amazingSlab font-bold">
-                  Ask AI about <span className="text-[#0066bb]"><img src="/Heireachmediafulllogo1.png" alt="AI Icon" className="h-auto w-[200px] inline-block" /></span>
+                  Ask AI about <span className="text-[#0066bb]"><img src="/Heireachmediafulllogo1.png" alt="AI Icon" className="h-auto w-[150px] inline-block" /></span>
                 </p>
                 <div className="flex flex-wrap justify-start sm:justify-start gap-2">
                   {aiProviders.map((provider) => (
