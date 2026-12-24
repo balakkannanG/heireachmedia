@@ -150,20 +150,7 @@ export default function Footer() {
       className={"bg-black px-4 md:px-8 w-[100%]  mt-10 md:mt-20 "}
     >
       <div className="grid grid-cols-3 lg:grid-cols-4  gap-4 auto-rows-auto relative place-content-center lg:px-16 md:px-8 sm:px-4 px-2">
-        {/* <div>
-          <motion.div
-            className="absolute top-0 left-0 w-[150px] h-[200px]"
-            initial={{ x: -100, opacity: 0 }}
-            animate={isVisible ? { x: 0, opacity: 1 } : { x: -100, opacity: 0 }}
-            transition={{ duration: 1.5, ease: "easeOut" }}
-          >
-            <Image
-              src="/images/footer/footerRectangle1.svg"
-              alt="rectangle1"
-              layout="fill"
-            />
-          </motion.div>
-        </div> */}
+   
 
         <AnimatePresence mode="popLayout">
           <motion.div
@@ -172,8 +159,16 @@ export default function Footer() {
             className="col-span-3 flex flex-wrap gap-4 mt-20   w-full"
             transition={{ duration: 2, ease: "anticipate" }}
           >
+              {/* Redirects Section */}
+            <div className="lg:flex-1 flex-2 w-full lg:hidden block  sm:w-full md:w-auto ">
+              {redirects.map((redirect, index) => (
+                <Typeography key={index} href={redirect.href} className="hover:text-[#0066bb] lg:px-16   transition-colors text-centerduration-300 text-start">
+                  {redirect.name}
+                </Typeography>
+              ))}
+            </div>
             {/* Personal Details Section */}
-            <div className="lg:flex-1 flex-2 sm:w-full md:w-auto  ">
+            <div className="lg:flex-1 flex-2 sm:w-full md:w-auto border-t border-[#a6a6a6] lg:border-t-0 pt-5 lg:pt-0 ">
               {personalDetails.map((details, index) => (
                 <Typeography
                   key={index}
@@ -247,8 +242,9 @@ export default function Footer() {
               </div>
             </div>
 
+
             {/* Redirects Section */}
-            <div className="flex-1   sm:w-full md:w-auto ">
+            <div className="lg:flex-1 flex-2 w-full hidden lg:block sm:w-full md:w-auto border-t border-[#a6a6a6] lg:border-t-0 pt-5 lg:pt-0 ">
               {redirects.map((redirect, index) => (
                 <Typeography key={index} href={redirect.href} className="hover:text-[#0066bb] lg:px-16   transition-colors text-centerduration-300 text-start">
                   {redirect.name}
@@ -257,14 +253,14 @@ export default function Footer() {
             </div>
 
             {/* Terms and Conditions Section */}
-            <div className="flex-1 sm:w-full md:w-auto ">
+            <div className="lg:flex-1 flex-2 w-full  sm:w-full md:w-auto border-t border-[#a6a6a6] lg:border-t-0 lg:px-1 pt-5 lg:pt-0">
               {ternsAndConditions.map((tnc, index) => (
-                <Typeography key={index} href={tnc.href} className="hover:text-[#0066bb] transition-colors text-start duration-300  ">
+                <Typeography key={index} href={tnc.href} className="hover:text-[#0066bb]  transition-colors text-centerduration-300 text-start ">
                   {tnc.name}
                 </Typeography>
               ))}
               <div className="mt-6 ">
-                <p className="mb-3 text-start text-xs uppercase tracking-[0.14em] text-[#a6a6a6] sm:text-start text-centerduration-300 font-amazingSlab font-bold">
+                <p className="mb-3 text-start text-xs uppercase tracking-[0.14em] text-[#a6a6a6] sm:text-start text-centerduration-300 font-amazingSlab font-bold ">
                   Ask AI about <span className="text-[#0066bb]"><img src="/Heireachmediafulllogo1.png" alt="AI Icon" className="h-auto w-[150px] inline-block" /></span>
                 </p>
                 <div className="flex flex-wrap  justify-start gap-1 lg:gap-2">
